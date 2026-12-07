@@ -1,2 +1,4 @@
+<img width="706" height="316" alt="drone3" src="https://github.com/user-attachments/assets/6d64ee1d-19c9-49da-9e2f-d5e5e268ad6a" />
+<img width="1847" height="851" alt="Dron FPV z białą osłoną 3D" src="https://github.com/user-attachments/assets/7632dac4-17bc-4226-a833-4dfda32162b4" />
 # autonomousdrone
 Repo for a DIY drone build for detecting people realtime
